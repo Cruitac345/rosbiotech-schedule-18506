@@ -188,9 +188,9 @@ try {
 render()
 
 const isLocal = ['127.0.0.1', 'localhost'].includes(location.hostname)
-if (isLocal && !data) {
+if (!data) {
   try {
-    const response = await fetch('./raspisanie-18506.json')
+    const response = await fetch('./raspisanie-18506.json', { cache: 'no-cache' })
     if (response.ok) {
       const initial = validate(await response.json())
       if (!data) {
@@ -200,7 +200,7 @@ if (isLocal && !data) {
       }
     }
   } catch {
-    error = 'Не удалось открыть локальную выгрузку. Её можно импортировать из JSON.'
+    error = 'Не удалось загрузить выгрузку расписания.'
     render()
   }
 }

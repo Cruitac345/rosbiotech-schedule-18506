@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17253d">
+  <title>Расписание · группа 18506</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <span class="brand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5.5" width="17" height="15" rx="2.5"/><path d="M7.5 3.5v4m9-4v4m-13 3h17m-12 5h2m3 0h2"/></svg> Учебный календарь</span>
+      <a href="https://dekanat.rosbiotech.ru/WebApp/#/Rasp/Group/18506" target="_blank" rel="noopener">Оригинал в деканате ↗</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <p class="group" id="group">Группа 18506</p>
+        <h1>Расписание</h1>
+      </div>
+      <div class="actions">
+        <label class="button" for="import">Импорт JSON</label>
+        <input id="import" type="file" accept=".json,application/json" class="visually-hidden">
+        <button id="backup" type="button" disabled>Скачать JSON</button>
+        <button class="primary" id="csv" type="button" disabled>Скачать CSV недели</button>
+      </div>
+    </div>
+    <section aria-labelledby="range">
+      <div class="toolbar">
+        <div>
+          <p class="caption">Неделя</p>
+          <h2 id="range"></h2>
+        </div>
+        <div class="actions week-controls">
+          <button id="prev" type="button" aria-label="Предыдущая неделя">‹</button>
+          <button id="today" type="button">Текущая</button>
+          <button id="next" type="button" aria-label="Следующая неделя">›</button>
+        </div>
+      </div>
+      <p class="notice" id="status" role="status"></p>
+      <div id="week" class="week"></div>
+    </section>
+  </main>
+</body>
+</html>
+
